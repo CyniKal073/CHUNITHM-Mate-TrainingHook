@@ -1,0 +1,36 @@
+# 游戏本体与运行数据（绝不上传）
+bin/
+data/
+firm/
+license/
+firmware/
+*.exe.orig
+
+# Ghidra / REA 分析数据库（数百 MB）
+tools/rea-analysis/
+*.gpr
+*.rep
+
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+
+# 构建产物与发布包
+build/
+dist/
+*.zip
+*.dll
+*.pdb
+*.obj
+
+# 运行状态与日志
+*.log
+*.stop
+*.pid
+training_panel_cmd.txt
+training_panel_state.txt
+probe_host_status.txt
+
+# 面板冒烟测试截图
+*.png
